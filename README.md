@@ -1,6 +1,6 @@
 
 
-Olá, meu nome é Dan. Sou Estudante de **Biblioteconomia** e iniciante em **programação front-end**, aprendendo no programa **Trilhas**.
+Olá, meu nome é Dan. Sou Estudante de **Biblioteconomia** e iniciante em **programação front-end**, participando do programa **Trilhas**.
 
 
 - 📚 Estudo Biblioteconomia
